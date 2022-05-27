@@ -60,7 +60,7 @@
 ## 권장사양
 
 ## 컨벤션
-- 컨벤션 문서
+- [컨벤션 문서](https://github.com/TeamThirteenTEST/test-repo/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%AC%B8%EC%84%9C)
 
 ## 전체일정
 Sprint1 (5/27~6/3)
